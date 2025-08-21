@@ -1,0 +1,11 @@
+# Navi IA Chat v3 — Netlify config
+[build]
+  publish = "public"
+  command = ""
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[build.environment]
+  NODE_VERSION = "20"
